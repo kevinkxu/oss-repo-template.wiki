@@ -1,0 +1,3 @@
+## Week of 7/18
+
+During this week, I got acquainted with the basics of the project. I worked on reviewing the code base and familiarizing myself with tech stack. For example, I took some time to review Java since I did not use it since I took Principles of Software. Lastly, I was assigned to work on implementing a puzzle and I contacted the person who was already working on it. He has not responded yet.
