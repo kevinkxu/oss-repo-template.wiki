@@ -8,4 +8,4 @@ During this week, I was able to get more familiar with the codebase. I've been w
 
 ## Week of 8/15
 
-During this week, I was able to write documentation for a few puzzles. Much of the Battleship documentation was already completed; however, there were still some methods to complete. I wrote documentation for a few of the Battleship classes, such as BattleshipClue and a few rule classes. Likewise, I was able to touch up on documentation for the TreeTent and LightUp puzzles. 
+During this week, I was able to write documentation for a few puzzles. Much of the Battleship documentation was already completed; however, there were still some methods to complete. I wrote documentation for a few of the Battleship classes, such as BattleshipClue and a few rule classes. Likewise, I was able to touch up on documentation for the TreeTent. Most of the changes were made to the LightUp puzzle, where documentation for a few important helper methods were added.
